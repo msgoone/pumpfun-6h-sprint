@@ -1,0 +1,1 @@
+{"description":"Confirmed-momentum pump.fun paper-trading bot: +25% take-profit, -10% hard stop, pace tiers to clear the 20-coin bar in 6 hours.","engines":{"node":">=22.18"},"name":"pumpfun-6h-paper-sprint","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
